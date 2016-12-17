@@ -1,0 +1,1 @@
+This articles describe how ECS lang is generated to Entitas-CSharp
